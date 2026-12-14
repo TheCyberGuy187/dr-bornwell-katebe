@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Bornwell Katebe, PhD | Speech-Language Pathologist, Lecturer &amp; Researcher</title>
+  <meta name="description" content="Academic and clinical portfolio of Dr. Bornwell Katebe, PhD — Speech-Language Pathologist, University Lecturer, Deputy Head Teacher, Researcher, and Board Member for Research & Consultancy at MIBT." />
+
+  <!--
+    ==========================================================================
+    REPOSITORY ASSET MANIFEST (Place these files next to index.html)
+    ==========================================================================
+    1. portrait.jpg          -> Enhanced portrait of Dr. Bornwell Katebe
+    2. ul-lafayette.png      -> University of Louisiana at Lafayette logo (from image_a2d20c.png)
+    3. unza.png              -> University of Zambia logo (from image_a2cf1f.png)
+    4. kwame-nkrumah.png     -> Kwame Nkrumah University logo (from image_a2cee9.png)
+    5. lmmu.png              -> Levy Mwanawasa Medical University logo (from image_a2ce4e.png)
+    6. mukuba.png            -> Mukuba University logo (from image_a2cb22.png)
+    7. zamise.png            -> Zambia Institute of Special Education logo (from image_a2ce09.png)
+    8. mufulira-college.png  -> Mufulira College of Education logo (from image_a2cae1.png)
+
+    Every <img> uses relative paths (e.g., "./unza.png") so it works both
+    locally and on GitHub Pages at /dr-bornwell-katebe/, and includes a clean
+    fallback badge/placeholder if any file has not been uploaded yet.
+    ==========================================================================
+  -->
+
+  <!-- Google Fonts: Merriweather (Editorial Serif) & Inter (Clean Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Merriweather', 'Georgia', 'serif'],
+          },
+          colors: {
+            navy: {
+              950: '#080d1a',
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#334155',
+            },
+            amber: {
+              600: '#d97706',
+              700: '#b45309',
+              800: '#92400e',
+            },
+            ivory: {
+              50: '#fdfcf9',
+              100: '#f7f4ec',
+              200: '#eee9dc',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base Typography & Anti-Overlap Safeguards */
+    html {
+      scroll-padding-top: 5.5rem;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #fdfcf9;
+      color: #0f172a;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-editorial {
+      font-family: 'Merriweather', Georgia, serif;
+      line-height: 1.3;
+    }
+
+    /* Card Surface with Explicit Spacing & Safe Hover */
+    .academic-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 18px -4px rgba(15, 23, 42, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      position: relative;
+      z-index: 1;
+    }
+
+    .academic-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px -6px rgba(15, 23, 42, 0.09);
+      border-color: #cbd5e1;
+    }
+
+    /* Portrait Styling */
+    .portrait-img {
+      object-fit: cover;
+      object-position: top center;
+      filter: contrast(1.03) saturate(1.04) brightness(1.01);
+    }
+
+    /* Institutional Emblem Frame: Keeps logos crisp, proportionate, and non-overlapping */
+    .logo-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 0.75rem;
+      padding: 0.45rem;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Timeline Track Positioned Cleanly Beside Cards */
+    .timeline-track {
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    @media (min-width: 640px) {
+      .timeline-track {
+        padding-left: 2.5rem;
+      }
+    }
+
+    .timeline-track::before {
+      content: '';
+      position: absolute;
+      top: 0.75rem;
+      bottom: 0.75rem;
+      left: 0.65rem;
+      width: 2px;
+      background: linear-gradient(to bottom, #b45309, #cbd5e1 85%, transparent);
+    }
+
+    @media (min-width: 640px) {
+      .timeline-track::before {
+        left: 0.85rem;
+      }
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -1.65rem;
+      top: 1.75rem;
+      width: 0.875rem;
+      height: 0.875rem;
+      border-radius: 9999px;
+      background-color: #b45309;
+      box-shadow: 0 0 0 4px #fef3c7;
+    }
+
+    @media (min-width: 640px) {
+      .timeline-dot {
+        left: -1.95rem;
+      }
+    }
+
+    /* Print Stylesheet for Clean CV Export */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11pt;
+      }
+      header, .no-print, #contact-form-wrapper, #toast {
+        display: none !important;
+      }
+      section {
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+        break-inside: avoid;
+      }
+      .academic-card {
+        box-shadow: none !important;
+        border: 1px solid #d1d5db !important;
+        break-inside: avoid;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-700 selection:text-white">
+
+  <!-- Toast Notification Banner -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none max-w-sm">
+    <div class="bg-navy-900 text-white px-4 py-3 rounded-xl shadow-2xl border border-slate-700 flex items-center gap-3 text-sm font-medium">
+      <svg class="w-5 h-5 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+      </svg>
+      <span id="toast-message">Action completed</span>
+    </div>
+  </div>
+
+  <!-- Sticky Top Navigation Bar (Single-row flex with clean gap and mobile drawer) -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-4 min-h-16 sm:min-h-20 py-2">
+        <!-- Brand / Academic Title -->
+        <a href="#top" class="flex items-center gap-3 min-w-0 group">
+          <div class="w-10 h-10 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center font-editorial font-bold text-base shrink-0 group-hover:bg-amber-700 group-hover:text-white transition-colors">
+            BK
+          </div>
+          <div class="min-w-0">
+            <span class="block font-editorial font-bold text-navy-900 text-sm sm:text-base truncate">
+              Dr. Bornwell Katebe, PhD
+            </span>
+            <span class="block text-[11px] uppercase tracking-wider text-slate-500 font-medium truncate">
+              Speech-Language Pathologist &amp; Researcher
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden xl:flex items-center flex-wrap gap-5 text-sm font-medium text-slate-600">
+          <a href="#about" class="whitespace-nowrap hover:text-amber-700 transition-colors">About</a>
+          <a href="#affiliations" class="whitespace-nowrap hover:text-amber-700 transition-colors">Affiliations</a>
+          <a href="#education" class="whitespace-nowrap hover:text-amber-700 transition-colors">Education</a>
+          <a href="#experience" class="whitespace-nowrap hover:text-amber-700 transition-colors">Experience</a>
+          <a href="#research" class="whitespace-nowrap hover:text-amber-700 transition-colors">Research</a>
+          <a href="#service" class="whitespace-nowrap hover:text-amber-700 transition-colors">Governance</a>
+          <a href="#contact" class="whitespace-nowrap hover:text-amber-700 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Actions & Mobile Menu Button -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <button
+            type="button"
+            onclick="window.print()"
+            class="no-print inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-semibold shadow-xs transition-colors cursor-pointer whitespace-nowrap"
+            title="Print or Save Academic CV as PDF"
+          >
+            <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+            </svg>
+            <span>Print CV</span>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="xl:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none cursor-pointer"
+            aria-label="Toggle Navigation Menu"
+            aria-expanded="false"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile / Tablet Navigation Drawer -->
+      <div id="mobile-menu" class="hidden xl:hidden pb-4 pt-2 border-t border-slate-100">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm font-medium">
+          <a href="#about" class="mobile-link px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">About</a>
+          <a href="#affiliations" class="mobile-link px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Affiliations</a>
+          <a href="#education" class="mobile-link px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Education</a>
+          <a href="#experience" class="mobile-link px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Experience</a>
+          <a href="#research" class="mobile-link px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Research</a>
+          <a href="#service" class="mobile-link px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Governance</a>
+          <a href="#contact" class="mobile-link px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO / EXECUTIVE PROFILE SECTION -->
+    <section id="about" class="bg-gradient-to-b from-ivory-100 via-ivory-50 to-white py-12 sm:py-16 lg:py-20 border-b border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+          <!-- Left Column: Portrait & Quick Facts Card -->
+          <div class="lg:col-span-5 flex flex-col items-center">
+            <div class="w-full max-w-sm bg-white p-4 rounded-2xl border border-slate-200/90 shadow-lg">
+              <div class="aspect-[4/5] w-full rounded-xl overflow-hidden bg-slate-100 border border-slate-200/70">
+                <img
+                  id="dr-katebe-portrait"
+                  src="./portrait.jpg"
+                  alt="Dr. Bornwell Katebe, PhD — Speech-Language Pathologist, Lecturer, and Researcher"
+                  class="w-full h-full portrait-img"
+                  onerror="handleImageFallback(this, 'Dr. Bornwell Katebe, PhD')"
+                />
+              </div>
+
+              <!-- Location & Status Strip Below Photo (Zero text overlaid on face) -->
+              <div class="mt-3.5 pt-3 border-t border-slate-100 space-y-2.5">
+                <div class="flex items-center justify-between gap-2 text-xs">
+                  <span class="inline-flex items-center gap-1.5 font-medium text-slate-700">
+                    <svg class="w-4 h-4 text-amber-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                    <span>Mufulira, Copperbelt, Zambia</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1 font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full shrink-0">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+                    TCZ Registered
+                  </span>
+                </div>
+
+                <div class="flex items-center justify-between gap-2 pt-1 no-print">
+                  <span class="text-[11px] text-slate-500">Asset: <code class="text-slate-700">portrait.jpg</code></span>
+                  <button
+                    type="button"
+                    onclick="downloadPhoto()"
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-800 hover:text-amber-900 bg-amber-50 hover:bg-amber-100 px-3 py-1.5 rounded-lg transition-colors cursor-pointer"
+                  >
+                    <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                    </svg>
+                    <span>Save Portrait</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Biography, Roles & Academic Profiles -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-800">
+              <span class="px-3 py-1 rounded-full bg-amber-700/10 border border-amber-700/20">Speech-Language Pathologist</span>
+              <span class="px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-700">University Lecturer</span>
+              <span class="px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-700">Researcher</span>
+            </div>
+
+            <h1 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-black text-navy-900 tracking-tight">
+              Dr. Bornwell Katebe, <span class="text-amber-700">PhD</span>
+            </h1>
+
+            <p class="text-sm sm:text-base font-semibold text-slate-800 border-l-4 border-amber-700 pl-4 py-0.5">
+              Deputy Head Teacher &bull; PhD in Communication Sciences &amp; Disorders (Speech-Language Pathology) &bull; Founder &amp; Chair, Stuttering Association of Zambia &bull; Board Member for Research &amp; Consultancy, MIBT
+            </p>
+
+            <p class="text-sm sm:text-base text-slate-600">
+              Associated with <strong>Mufulira, Zambia (Copperbelt Province)</strong>, Dr. Bornwell Katebe brings more than 15 years of progressive teaching, special needs education, school leadership, and university lecturing experience—including over two years in senior school leadership and six years teaching and supervising postgraduate research at university level. His scholarship centers on communicative disorders, assessment and evaluation, teachers' beliefs and attitudes toward learners who stutter in Zambia, and retrospective miscue analysis in a second language for bilingual students.
+            </p>
+
+            <!-- Summary Highlights Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-1">
+              <div class="bg-white rounded-xl p-4 border border-slate-200/90 shadow-2xs">
+                <div class="font-editorial text-xl font-bold text-navy-900">15+ Years</div>
+                <div class="text-xs text-slate-500 mt-1">Teaching, Special Needs &amp; Leadership</div>
+              </div>
+              <div class="bg-white rounded-xl p-4 border border-slate-200/90 shadow-2xs">
+                <div class="font-editorial text-xl font-bold text-amber-700">6+ Years</div>
+                <div class="text-xs text-slate-500 mt-1">University Teaching &amp; Supervision</div>
+              </div>
+              <div class="bg-white rounded-xl p-4 border border-slate-200/90 shadow-2xs">
+                <div class="font-editorial text-xl font-bold text-navy-900">MIBT Board</div>
+                <div class="text-xs text-slate-500 mt-1">Research &amp; Consultancy Governance</div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-1 no-print">
+              <a href="#research" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold shadow-sm transition-colors">
+                <span>Publications &amp; Research</span>
+                <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-50 text-navy-900 border border-slate-300 text-sm font-semibold transition-colors">
+                <span>Contact &amp; Inquiries</span>
+              </a>
+            </div>
+
+            <!-- Research Profiles & Credentials -->
+            <div class="flex flex-wrap items-center gap-2.5 pt-3 border-t border-slate-200/80 text-xs">
+              <span class="font-semibold uppercase tracking-wider text-slate-400">Academic Profiles:</span>
+              <a
+                href="https://www.researchgate.net/search?q=Bornwell%20Katebe"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-teal-50 text-slate-700 hover:text-teal-800 border border-slate-200 font-semibold transition-colors"
+              >
+                <span class="w-2 h-2 rounded-full bg-teal-600 shrink-0"></span>
+                <span>ResearchGate</span>
+              </a>
+              <a
+                href="https://www.academia.edu/People/Bornwell_Katebe"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-amber-50 text-slate-700 hover:text-amber-800 border border-slate-200 font-semibold transition-colors"
+              >
+                <span class="w-2 h-2 rounded-full bg-amber-700 shrink-0"></span>
+                <span>Academia.edu</span>
+              </a>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-50 text-amber-900 border border-amber-200/80 font-semibold">
+                <span>Board Member: Research &amp; Consultancy (MIBT)</span>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INSTITUTIONAL AFFILIATIONS STRIP (ALL 7 UNIVERSITY & COLLEGE LOGOS) -->
+    <section id="affiliations" class="py-12 sm:py-14 bg-white border-b border-slate-200/80 reveal">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-700">Universities &amp; Colleges</span>
+            <h2 class="font-editorial text-xl sm:text-2xl font-bold text-navy-900 mt-1">Institutional Affiliations &amp; Emblems</h2>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-500 max-w-md">
+            Higher education, medical, and teacher-training institutions linked to Dr. Katebe's degrees, lecturing, and training work.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+          <!-- 1. University of Louisiana at Lafayette -->
+          <div class="academic-card rounded-xl p-4 flex items-center gap-4">
+            <div class="logo-frame w-20 h-14">
+              <img
+                src="./ul-lafayette.png"
+                alt="University of Louisiana at Lafayette Logo"
+                onerror="handleImageFallback(this, 'UL Lafayette')"
+              />
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-sans font-bold text-navy-900 text-sm">University of Louisiana at Lafayette</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Ph.D. (2019) &bull; Graduate Teaching Assistant (USA)</p>
+            </div>
+          </div>
+
+          <!-- 2. University of Zambia (UNZA) -->
+          <div class="academic-card rounded-xl p-4 flex items-center gap-4">
+            <div class="logo-frame w-16 h-16">
+              <img
+                src="./unza.png"
+                alt="University of Zambia Logo"
+                onerror="handleImageFallback(this, 'UNZA')"
+              />
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-sans font-bold text-navy-900 text-sm">University of Zambia (UNZA)</h3>
+              <p class="text-xs text-slate-500 mt-0.5">M.Ed. SLP (2013–2015) &bull; B.Ed. Special Ed. (2012)</p>
+            </div>
+          </div>
+
+          <!-- 3. Kwame Nkrumah University -->
+          <div class="academic-card rounded-xl p-4 flex items-center gap-4">
+            <div class="logo-frame w-16 h-16">
+              <img
+                src="./kwame-nkrumah.png"
+                alt="Kwame Nkrumah University Logo"
+                onerror="handleImageFallback(this, 'KNU')"
+              />
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-sans font-bold text-navy-900 text-sm">Kwame Nkrumah University</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Lecturer, M.Ed. Supervisor &amp; Examiner (2021–Present)</p>
+            </div>
+          </div>
+
+          <!-- 4. Levy Mwanawasa Medical University (LMMU) -->
+          <div class="academic-card rounded-xl p-4 flex items-center gap-4">
+            <div class="logo-frame w-20 h-14">
+              <img
+                src="./lmmu.png"
+                alt="Levy Mwanawasa Medical University Logo"
+                onerror="handleImageFallback(this, 'LMMU')"
+              />
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-sans font-bold text-navy-900 text-sm">Levy Mwanawasa Medical University</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Speech-Language Therapy Lecturer &amp; Facilitator</p>
+            </div>
+          </div>
+
+          <!-- 5. Mukuba University -->
+          <div class="academic-card rounded-xl p-4 flex items-center gap-4">
+            <div class="logo-frame w-16 h-16">
+              <img
+                src="./mukuba.png"
+                alt="Mukuba University Logo"
+                onerror="handleImageFallback(this, 'Mukuba')"
+              />
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-sans font-bold text-navy-900 text-sm">Mukuba University</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Part-Time Lecturer in Inclusive Schooling (2021–2022)</p>
+            </div>
+          </div>
+
+          <!-- 6. ZAMISE -->
+          <div class="academic-card rounded-xl p-4 flex items-center gap-4">
+            <div class="logo-frame w-16 h-16">
+              <img
+                src="./zamise.png"
+                alt="Zambia Institute of Special Education (ZAMISE) Logo"
+                onerror="handleImageFallback(this, 'ZAMISE')"
+              />
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-sans font-bold text-navy-900 text-sm">Zambia Institute of Special Education</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Diploma in Special Education, With Merit (2009)</p>
+            </div>
+          </div>
+
+          <!-- 7. Mufulira College of Education -->
+          <div class="academic-card rounded-xl p-4 flex items-center gap-4 sm:col-span-2 lg:col-span-1">
+            <div class="logo-frame w-16 h-16">
+              <img
+                src="./mufulira-college.png"
+                alt="Mufulira College of Education Logo"
+                onerror="handleImageFallback(this, 'MCE')"
+              />
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-sans font-bold text-navy-900 text-sm">Mufulira College of Education</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Primary Teachers' Certificate, Distinction (2002)</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION & EARLIER TEACHING ROOTS -->
+    <section id="education" class="py-14 sm:py-20 bg-ivory-50 border-b border-slate-200/80 reveal">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-700">Academic Background</span>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Doctoral, Master's &amp; Earlier Education</h2>
+          </div>
+          <p class="text-sm text-slate-600 max-w-md">
+            Structured across doctoral and postgraduate speech-language pathology studies, special education training, and foundational teaching in Zambia.
+          </p>
+        </div>
+
+        <div class="timeline-track space-y-6">
+
+          <!-- Doctoral Studies Card (ul-lafayette.png) -->
+          <article class="relative academic-card rounded-2xl p-5 sm:p-6">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+              <div class="flex items-start gap-4 min-w-0">
+                <div class="logo-frame w-20 h-14 mt-0.5">
+                  <img
+                    src="./ul-lafayette.png"
+                    alt="University of Louisiana at Lafayette Emblem"
+                    onerror="handleImageFallback(this, 'UL Lafayette')"
+                  />
+                </div>
+                <div class="min-w-0 space-y-1.5">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="px-3 py-0.5 rounded-full text-xs font-bold bg-navy-900 text-white">2019 &bull; Ph.D.</span>
+                    <span class="text-xs font-semibold text-amber-800 bg-amber-100/80 px-2.5 py-0.5 rounded-full">Lafayette, Louisiana, USA</span>
+                  </div>
+                  <h3 class="font-editorial text-lg sm:text-xl font-bold text-navy-900">
+                    Ph.D. in Communication Sciences and Disorders / Speech-Language Pathology (Applied Language &amp; Speech Science)
+                  </h3>
+                  <p class="text-sm font-semibold text-slate-700">University of Louisiana at Lafayette</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 p-4 rounded-xl bg-ivory-50 border border-slate-200/80 text-xs sm:text-sm text-slate-700">
+              <span class="font-bold text-navy-900">2019 Dissertation:</span>
+              <em>"Beliefs and Attitudes of Zambian Teachers toward Stuttering and Students Who Stutter in Selected Schools: A Mixed Methods Investigation"</em>
+            </div>
+          </article>
+
+          <!-- Master's Degree Card (unza.png) -->
+          <article class="relative academic-card rounded-2xl p-5 sm:p-6">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="flex items-start gap-4 min-w-0">
+              <div class="logo-frame w-16 h-16 mt-0.5">
+                <img
+                  src="./unza.png"
+                  alt="University of Zambia Emblem"
+                  onerror="handleImageFallback(this, 'UNZA')"
+                />
+              </div>
+              <div class="min-w-0 space-y-1.5">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-3 py-0.5 rounded-full text-xs font-bold bg-slate-100 text-navy-900">2013 – 2015 &bull; Master's Degree</span>
+                  <span class="text-xs font-medium text-slate-500">Lusaka, Zambia</span>
+                </div>
+                <h3 class="font-editorial text-lg font-bold text-navy-900">
+                  Master's Degree in Speech, Language and Communication Disorders / Speech-Language Pathology (M.Ed.)
+                </h3>
+                <p class="text-sm font-semibold text-slate-700">University of Zambia (UNZA)</p>
+                <p class="text-xs sm:text-sm text-slate-600">
+                  Also earned a <strong>Bachelor of Education in Special Education (With Merit, 2012)</strong> at the University of Zambia.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Earlier Education & Special Needs Teaching Card (zamise.png + mufulira-college.png) -->
+          <article class="relative academic-card rounded-2xl p-5 sm:p-6">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="px-3 py-0.5 rounded-full text-xs font-bold bg-amber-700/10 text-amber-800">
+                  Earlier Education &amp; Special Needs Teaching
+                </span>
+                <span class="text-xs font-medium text-slate-500">Mufulira &amp; Luapula Province, Zambia</span>
+              </div>
+
+              <h3 class="font-editorial text-lg font-bold text-navy-900">
+                Foundations in Special Education, Primary Teacher Training &amp; Classroom Practice
+              </h3>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+                <!-- ZAMISE Sub-block -->
+                <div class="p-4 rounded-xl bg-ivory-50 border border-slate-200/80 flex items-start gap-3.5">
+                  <div class="logo-frame w-14 h-14">
+                    <img
+                      src="./zamise.png"
+                      alt="ZAMISE Emblem"
+                      onerror="handleImageFallback(this, 'ZAMISE')"
+                    />
+                  </div>
+                  <div class="min-w-0">
+                    <h4 class="font-sans font-bold text-sm text-navy-900">Zambia Institute of Special Education (ZAMISE)</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Diploma in Special Education (With Merit, 2009) &bull; Specialized support for learners with special educational needs.</p>
+                  </div>
+                </div>
+
+                <!-- Mufulira College of Education Sub-block -->
+                <div class="p-4 rounded-xl bg-ivory-50 border border-slate-200/80 flex items-start gap-3.5">
+                  <div class="logo-frame w-14 h-14">
+                    <img
+                      src="./mufulira-college.png"
+                      alt="Mufulira College of Education Emblem"
+                      onerror="handleImageFallback(this, 'MCE')"
+                    />
+                  </div>
+                  <div class="min-w-0">
+                    <h4 class="font-sans font-bold text-sm text-navy-900">Mufulira College of Education</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Primary Teachers' Certificate (Distinction, 2002) &bull; Registered Primary School Teacher with Teaching Council of Zambia (2017).</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-white border border-slate-200/90 text-xs sm:text-sm text-slate-600">
+                <strong class="text-navy-900">School &amp; Community Teaching Ties:</strong> Experienced teaching learners with special educational needs in <strong>Mufulira</strong>, with ties to <strong>Twampane Primary School</strong> (Mufulira) and <strong>Buyaka Primary School</strong> (Luapula Province), alongside senior leadership as <strong>Deputy Head Teacher</strong> at Muleya Winter Primary School, Mufulira (2025–Present).
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HIGHER EDUCATION, CLINICAL & LEADERSHIP EXPERIENCE -->
+    <section id="experience" class="py-14 sm:py-20 bg-white border-b border-slate-200/80 reveal">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-700">Academic &amp; Professional Roles</span>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Higher Education, Clinical &amp; School Leadership</h2>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="flex flex-wrap gap-2 no-print" role="tablist" aria-label="Filter experience roles">
+            <button type="button" onclick="filterExperience('all')" data-filter="all" class="exp-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-white transition-colors cursor-pointer">
+              All Roles
+            </button>
+            <button type="button" onclick="filterExperience('university')" data-filter="university" class="exp-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer">
+              Higher Education
+            </button>
+            <button type="button" onclick="filterExperience('clinical')" data-filter="clinical" class="exp-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer">
+              Clinical &amp; Workshops
+            </button>
+            <button type="button" onclick="filterExperience('leadership')" data-filter="leadership" class="exp-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer">
+              School Leadership
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Kwame Nkrumah University (kwame-nkrumah.png) -->
+          <article class="academic-card rounded-2xl p-6 exp-item flex flex-col justify-between" data-category="university">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div class="logo-frame w-14 h-14">
+                    <img
+                      src="./kwame-nkrumah.png"
+                      alt="Kwame Nkrumah University Logo"
+                      onerror="handleImageFallback(this, 'KNU')"
+                    />
+                  </div>
+                  <div class="min-w-0">
+                    <span class="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-navy-900 text-white">2021 – Present</span>
+                    <h3 class="font-editorial text-base sm:text-lg font-bold text-navy-900 mt-1">Kwame Nkrumah University</h3>
+                  </div>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-amber-800">Part-Time Lecturer, Master's Research Supervisor &amp; Board of Examiners (2023)</p>
+              <p class="text-xs sm:text-sm text-slate-600">
+                Teaches <em>Neuropsychological Assessment of Learning Disabilities</em> and <em>Contemporary Approaches to Counselling</em> (Kabwe), and supervises five Master's candidates (2023–Present).
+              </p>
+            </div>
+          </article>
+
+          <!-- Levy Mwanawasa Medical University (lmmu.png) -->
+          <article class="academic-card rounded-2xl p-6 exp-item flex flex-col justify-between" data-category="clinical">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div class="logo-frame w-16 h-12">
+                    <img
+                      src="./lmmu.png"
+                      alt="Levy Mwanawasa Medical University Logo"
+                      onerror="handleImageFallback(this, 'LMMU')"
+                    />
+                  </div>
+                  <div class="min-w-0">
+                    <span class="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-teal-50 text-teal-900 border border-teal-200">2020 &amp; 2023</span>
+                    <h3 class="font-editorial text-base sm:text-lg font-bold text-navy-900 mt-1">Levy Mwanawasa Medical University</h3>
+                  </div>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-amber-800">Part-Time Lecturer (2023) &amp; Therapy Workshop Facilitator (Sept–Oct 2020)</p>
+              <p class="text-xs sm:text-sm text-slate-600">
+                Lectures in <em>Phonetics &amp; Phonology</em> and <em>Fundamentals of Speech-Language Therapy</em> (Lusaka), and facilitated consultative workshops for occupational and speech therapists.
+              </p>
+            </div>
+          </article>
+
+          <!-- Mukuba University (mukuba.png) -->
+          <article class="academic-card rounded-2xl p-6 exp-item flex flex-col justify-between" data-category="university">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div class="logo-frame w-14 h-14">
+                    <img
+                      src="./mukuba.png"
+                      alt="Mukuba University Logo"
+                      onerror="handleImageFallback(this, 'Mukuba')"
+                    />
+                  </div>
+                  <div class="min-w-0">
+                    <span class="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-slate-100 text-navy-900">2021 – 2022</span>
+                    <h3 class="font-editorial text-base sm:text-lg font-bold text-navy-900 mt-1">Mukuba University</h3>
+                  </div>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-amber-800">Part-Time Lecturer — Inclusive Schooling (Kitwe)</p>
+              <p class="text-xs sm:text-sm text-slate-600">
+                Delivered undergraduate coursework on inclusive schooling practices, supporting learners with diverse educational and communication needs.
+              </p>
+            </div>
+          </article>
+
+          <!-- UL Lafayette Graduate Teaching Assistant (ul-lafayette.png) -->
+          <article class="academic-card rounded-2xl p-6 exp-item flex flex-col justify-between" data-category="university">
+            <div class="space-y-3">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div class="logo-frame w-16 h-12">
+                    <img
+                      src="./ul-lafayette.png"
+                      alt="University of Louisiana at Lafayette Logo"
+                      onerror="handleImageFallback(this, 'UL Lafayette')"
+                    />
+                  </div>
+                  <div class="min-w-0">
+                    <span class="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-slate-100 text-navy-900">2018 – 2019</span>
+                    <h3 class="font-editorial text-base sm:text-lg font-bold text-navy-900 mt-1">University of Louisiana at Lafayette</h3>
+                  </div>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm font-semibold text-amber-800">Graduate Teaching Assistant (USA)</p>
+              <p class="text-xs sm:text-sm text-slate-600">
+                Supported instruction in <em>Fluency Disorders</em>, <em>Fundamentals of Speech &amp; Language Disorders</em>, and <em>Experimental Research Design</em>.
+              </p>
+            </div>
+          </article>
+
+          <!-- Deputy Head Teacher & School Leadership -->
+          <article class="academic-card rounded-2xl p-6 exp-item flex flex-col justify-between" data-category="leadership">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-amber-700/10 text-amber-800">2025 – Present</span>
+                <span class="text-xs font-medium text-slate-500">Mufulira, Zambia</span>
+              </div>
+              <h3 class="font-editorial text-base sm:text-lg font-bold text-navy-900">Deputy Head Teacher — Muleya Winter Primary School</h3>
+              <p class="text-xs sm:text-sm text-slate-600">
+                Works alongside the Head Teacher on daily school administration, teaching quality, teacher mentorship, and learner welfare, building on over 15 years of teaching and special needs education in Mufulira (including Twampane Primary School) and Luapula Province (Buyaka Primary School).
+              </p>
+            </div>
+          </article>
+
+          <!-- Speech Therapy Training & Advocacy -->
+          <article class="academic-card rounded-2xl p-6 exp-item flex flex-col justify-between" data-category="clinical">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-amber-700/10 text-amber-800">July 2022 &bull; Ongoing</span>
+                <span class="text-xs font-medium text-slate-500">Lusaka &amp; Nationwide</span>
+              </div>
+              <h3 class="font-editorial text-base sm:text-lg font-bold text-navy-900">Speech Therapy Workshop Co-Facilitator &amp; SAZ Chair</h3>
+              <p class="text-xs sm:text-sm text-slate-600">
+                Co-facilitated speech therapy teacher training at Bauleni Special Needs School (Lusaka) with Ulendo Centre for Disability &amp; CBID, and leads national stuttering advocacy as Founder &amp; Chair of the Stuttering Association of Zambia.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RESEARCH FOCUS & SELECTED PUBLICATIONS -->
+    <section id="research" class="py-14 sm:py-20 bg-ivory-50 border-b border-slate-200/80 reveal">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-700">Research &amp; Scholarship</span>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Research Focus &amp; Selected Publications</h2>
+          <p class="text-sm sm:text-base text-slate-600 mt-2">
+            Scholarly work across communicative disorders, assessment and evaluation, teachers' beliefs and attitudes toward learners who stutter in Zambia, and retrospective miscue analysis in a second language for bilingual students.
+          </p>
+        </div>
+
+        <!-- Research Focus Pillars -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+          <div class="academic-card rounded-xl p-5">
+            <h3 class="font-editorial text-sm font-bold text-navy-900 mb-1.5">Communicative Disorders &amp; Stuttering</h3>
+            <p class="text-xs text-slate-600">Fluency disorders, stuttering in Zambian schools, and national advocacy.</p>
+          </div>
+          <div class="academic-card rounded-xl p-5">
+            <h3 class="font-editorial text-sm font-bold text-navy-900 mb-1.5">Teachers' Beliefs &amp; Attitudes</h3>
+            <p class="text-xs text-slate-600">Mixed-methods investigation of educator perceptions and classroom inclusion.</p>
+          </div>
+          <div class="academic-card rounded-xl p-5">
+            <h3 class="font-editorial text-sm font-bold text-navy-900 mb-1.5">Bilingual Miscue Analysis</h3>
+            <p class="text-xs text-slate-600">Retrospective miscue analysis in a second language for bilingual students.</p>
+          </div>
+          <div class="academic-card rounded-xl p-5">
+            <h3 class="font-editorial text-sm font-bold text-navy-900 mb-1.5">Assessment &amp; Evaluation</h3>
+            <p class="text-xs text-slate-600">Speech, language, learning disability, and neuropsychological evaluation.</p>
+          </div>
+        </div>
+
+        <!-- Search Filter for Publications -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+          <h3 class="font-editorial text-xl font-bold text-navy-900">Selected Publications &amp; Dissertation</h3>
+          <div class="w-full sm:w-72 no-print">
+            <label for="pub-search" class="sr-only">Filter publications</label>
+            <input
+              type="text"
+              id="pub-search"
+              oninput="filterPublications()"
+              placeholder="Search title, author, journal, or year..."
+              class="w-full px-3.5 py-2 rounded-xl bg-white border border-slate-300 text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-amber-700"
+            />
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <!-- 2024 Co-authored Work -->
+          <div class="academic-card rounded-2xl p-5 sm:p-6 pub-item" data-citation="Katebe, B., & Tetnowski, J. A. (2024). Teachers' Attitudes Toward Students Who Stutter in Zambia.">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+              <div class="space-y-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-navy-900 text-white">2024</span>
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-amber-100 text-amber-800">Journal Article</span>
+                </div>
+                <h4 class="font-editorial text-base sm:text-lg font-bold text-navy-900">
+                  Teachers' Attitudes Toward Students Who Stutter in Zambia
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-600"><strong>Katebe, B.</strong>, &amp; Tetnowski, J. A. (2024).</p>
+              </div>
+              <button type="button" onclick="copyCitation(this)" class="no-print shrink-0 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-navy-900 text-slate-700 hover:text-white text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap">
+                Copy Citation
+              </button>
+            </div>
+          </div>
+
+          <!-- 2023 IJRIISS Bilingual Miscue Analysis -->
+          <div class="academic-card rounded-2xl p-5 sm:p-6 pub-item" data-citation="Tembo, S. T., & Katebe, B. (2023). Retrospective Miscue Analysis in a Second Language for a Bilingual Student. International Journal of Research and Innovation in Social Science (IJRIISS).">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+              <div class="space-y-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-navy-900 text-white">2023</span>
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-teal-50 text-teal-800 border border-teal-200">IJRIISS</span>
+                </div>
+                <h4 class="font-editorial text-base sm:text-lg font-bold text-navy-900">
+                  Retrospective Miscue Analysis in a Second Language for a Bilingual Student
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-600">Tembo, S. T., &amp; <strong>Katebe, B.</strong> (2023). Published via IJRIISS.</p>
+              </div>
+              <button type="button" onclick="copyCitation(this)" class="no-print shrink-0 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-navy-900 text-slate-700 hover:text-white text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap">
+                Copy Citation
+              </button>
+            </div>
+          </div>
+
+          <!-- 2021 Attitudes of Teachers -->
+          <div class="academic-card rounded-2xl p-5 sm:p-6 pub-item" data-citation="Katebe, B. (2021). Attitudes of Teachers Towards Students Who Stutter in Selected Zambian Schools.">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+              <div class="space-y-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-navy-900 text-white">2021</span>
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-amber-100 text-amber-800">Research Publication</span>
+                </div>
+                <h4 class="font-editorial text-base sm:text-lg font-bold text-navy-900">
+                  Attitudes of Teachers Towards Students Who Stutter in Selected Zambian Schools
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-600"><strong>Katebe, B.</strong> (2021).</p>
+              </div>
+              <button type="button" onclick="copyCitation(this)" class="no-print shrink-0 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-navy-900 text-slate-700 hover:text-white text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap">
+                Copy Citation
+              </button>
+            </div>
+          </div>
+
+          <!-- 2019 Dissertation -->
+          <div class="academic-card rounded-2xl p-5 sm:p-6 pub-item" data-citation="Katebe, B. (2019). Beliefs and Attitudes of Zambian Teachers toward Stuttering and Students Who Stutter in Selected Schools: A Mixed Methods Investigation [Doctoral dissertation, University of Louisiana at Lafayette].">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+              <div class="space-y-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-navy-900 text-white">2019</span>
+                  <span class="px-2.5 py-0.5 rounded-md text-xs font-semibold bg-slate-100 text-slate-700">Ph.D. Dissertation</span>
+                </div>
+                <h4 class="font-editorial text-base sm:text-lg font-bold text-navy-900">
+                  Beliefs and Attitudes of Zambian Teachers toward Stuttering and Students Who Stutter in Selected Schools: A Mixed Methods Investigation
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-600"><strong>Katebe, B.</strong> (2019). University of Louisiana at Lafayette.</p>
+              </div>
+              <button type="button" onclick="copyCitation(this)" class="no-print shrink-0 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-navy-900 text-slate-700 hover:text-white text-xs font-semibold transition-colors cursor-pointer whitespace-nowrap">
+                Copy Citation
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BOARD GOVERNANCE, ACADEMIC SERVICE & COMPETENCIES -->
+    <section id="service" class="py-14 sm:py-20 bg-white border-b border-slate-200/80 reveal">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+
+          <div class="lg:col-span-7 space-y-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-amber-700">Leadership &amp; Service</span>
+              <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-navy-900 mt-1">Board Roles, Advocacy &amp; Peer Review</h2>
+            </div>
+
+            <div class="academic-card rounded-2xl p-5">
+              <h3 class="font-editorial text-base font-bold text-navy-900">Board Member for Research &amp; Consultancy — MIBT</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                Serves on the board for Research &amp; Consultancy at MIBT, supporting research direction, academic quality, and consultancy initiatives.
+              </p>
+            </div>
+
+            <div class="academic-card rounded-2xl p-5">
+              <h3 class="font-editorial text-base font-bold text-navy-900">Founder &amp; Chair — Stuttering Association of Zambia</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                Leads fluency advocacy, awareness, and support for learners and adults who stutter across Zambia.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="academic-card rounded-2xl p-5">
+                <h3 class="font-editorial text-sm font-bold text-navy-900">Board of Examiners (2023)</h3>
+                <p class="text-xs text-slate-600 mt-1">Kwame Nkrumah University examination and academic standards oversight.</p>
+              </div>
+              <div class="academic-card rounded-2xl p-5">
+                <h3 class="font-editorial text-sm font-bold text-navy-900">External Journal Reviewer</h3>
+                <p class="text-xs text-slate-600 mt-1">Zambia Interdisciplinary Journal of Education peer-review service.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="bg-ivory-100 rounded-2xl p-6 border border-slate-200/90 h-full flex flex-col justify-between gap-6">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-700">Key Competencies</span>
+                <h3 class="font-editorial text-xl font-bold text-navy-900 mt-1 mb-4">Core Strengths</h3>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-navy-900">School Leadership &amp; Teacher Support</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-navy-900">Inclusive Education &amp; Learner Welfare</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-navy-900">Early Identification of Learning Difficulties</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-navy-900">Curriculum Development</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-navy-900">Staff Training &amp; Professional Development</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-navy-900">Postgraduate Supervision</span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-navy-900">Research Methods &amp; Academic Writing</span>
+                </div>
+              </div>
+
+              <!-- Repository Image File Guide -->
+              <div class="p-4 rounded-xl bg-white border border-slate-200/90 text-xs text-slate-600">
+                <p class="font-bold text-navy-900 mb-1">Repository Image Filenames</p>
+                <p class="leading-relaxed">
+                  Place <code class="text-amber-800">portrait.jpg</code>, <code class="text-amber-800">ul-lafayette.png</code>, <code class="text-amber-800">unza.png</code>, <code class="text-amber-800">kwame-nkrumah.png</code>, <code class="text-amber-800">lmmu.png</code>, <code class="text-amber-800">mukuba.png</code>, <code class="text-amber-800">zamise.png</code>, and <code class="text-amber-800">mufulira-college.png</code> in the same folder as <code class="text-amber-800">index.html</code>.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. REFEREES & CONTACT -->
+    <section id="contact" class="py-14 sm:py-20 bg-ivory-50 reveal">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+        <!-- Referees -->
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-700">References</span>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-navy-900 mt-1 mb-6">Academic Referees</h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="academic-card rounded-2xl p-5">
+              <h3 class="font-editorial text-base font-bold text-navy-900">Dr. Kenneth K. Muzata</h3>
+              <p class="text-xs font-semibold text-amber-800 mt-0.5 mb-3">University of Zambia</p>
+              <p class="text-xs text-slate-600">+260 968 385 242</p>
+              <p class="text-xs text-slate-600 break-all mt-1">muzatakenneth@gmail.com</p>
+            </div>
+
+            <div class="academic-card rounded-2xl p-5">
+              <h3 class="font-editorial text-base font-bold text-navy-900">Dr. John A. Tetnowski</h3>
+              <p class="text-xs font-semibold text-amber-800 mt-0.5 mb-3">Oklahoma State University, USA</p>
+              <p class="text-xs text-slate-600">(405) 744-9638</p>
+              <p class="text-xs text-slate-600 break-all mt-1">john.tetnowski@okstate.edu</p>
+            </div>
+
+            <div class="academic-card rounded-2xl p-5">
+              <h3 class="font-editorial text-base font-bold text-navy-900">Dr. Cindy Gill-Sams</h3>
+              <p class="text-xs font-semibold text-amber-800 mt-0.5 mb-3">Texas Woman's University, USA</p>
+              <p class="text-xs text-slate-600">+1 (940) 898-2023</p>
+              <p class="text-xs text-slate-600 break-all mt-1">cgill@twu.edu</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Card -->
+        <div class="bg-navy-900 rounded-3xl p-6 sm:p-10 text-white shadow-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <div class="lg:col-span-5 space-y-4">
+              <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Direct Contact</span>
+              <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-white">Dr. Bornwell Katebe, PhD</h2>
+              <p class="text-xs sm:text-sm text-slate-300">
+                Mufulira, Copperbelt Province, Zambia
+              </p>
+              <div class="space-y-2 text-sm pt-2">
+                <p><span class="text-slate-400">Phone:</span> <a href="tel:+260966596130" class="font-semibold text-white hover:text-amber-400">+260 966 596 130</a></p>
+                <p><span class="text-slate-400">Email:</span> <a href="mailto:katebebornwell@gmail.com" class="font-semibold text-white hover:text-amber-400 break-all">katebebornwell@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div id="contact-form-wrapper" class="lg:col-span-7 bg-white rounded-2xl p-5 sm:p-6 text-navy-900">
+              <h3 class="font-editorial text-lg font-bold text-navy-900 mb-3">Send an Inquiry</h3>
+              <form id="inquiry-form" onsubmit="handleInquirySubmit(event)" class="space-y-3.5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label for="sender-name" class="block text-xs font-semibold text-slate-700 mb-1">Your Name *</label>
+                    <input type="text" id="sender-name" required placeholder="Full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-700" />
+                  </div>
+                  <div>
+                    <label for="sender-email" class="block text-xs font-semibold text-slate-700 mb-1">Your Email *</label>
+                    <input type="email" id="sender-email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-700" />
+                  </div>
+                </div>
+                <div>
+                  <label for="inquiry-message" class="block text-xs font-semibold text-slate-700 mb-1">Message *</label>
+                  <textarea id="inquiry-message" rows="3" required placeholder="Research, lecturing, supervision, MIBT consultancy, or workshop inquiry..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-amber-700"></textarea>
+                </div>
+                <button type="submit" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold transition-colors cursor-pointer">
+                  <span>Compose Email</span>
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy-950 text-slate-400 py-8 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
+      <p class="font-semibold text-white">Dr. Bornwell Katebe, PhD &bull; Speech-Language Pathologist &amp; Researcher</p>
+      <p>&copy; <span id="current-year"></span> Mufulira, Zambia</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Toast Notification
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 3000);
+    }
+
+    // Safe Image Fallback if a local asset file hasn't been uploaded yet
+    function handleImageFallback(imgEl, label) {
+      if (imgEl.dataset.fallbackApplied) return;
+      imgEl.dataset.fallbackApplied = 'true';
+      const safeLabel = encodeURIComponent(label);
+      imgEl.src = `https://placehold.co/240x180/f8fafc/0f172a?text=${safeLabel}`;
+    }
+
+    // Copy Publication Citation
+    function copyCitation(btn) {
+      const citation = btn.closest('.pub-item').getAttribute('data-citation');
+      const helper = document.createElement('textarea');
+      helper.value = citation;
+      document.body.appendChild(helper);
+      helper.select();
+      try {
+        document.execCommand('copy');
+        showToast('Citation copied to clipboard');
+      } catch (e) {
+        showToast('Copy failed; please select citation text manually');
+      }
+      document.body.removeChild(helper);
+    }
+
+    // Filter Experience Cards
+    function filterExperience(category) {
+      document.querySelectorAll('.exp-tab').forEach((tab) => {
+        const active = tab.getAttribute('data-filter') === category;
+        tab.className = active
+          ? 'exp-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-white transition-colors cursor-pointer'
+          : 'exp-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer';
+      });
+
+      document.querySelectorAll('.exp-item').forEach((item) => {
+        item.style.display = category === 'all' || item.getAttribute('data-category') === category ? '' : 'none';
+      });
+    }
+
+    // Filter Publications
+    function filterPublications() {
+      const q = document.getElementById('pub-search').value.toLowerCase().trim();
+      document.querySelectorAll('.pub-item').forEach((item) => {
+        item.style.display = item.textContent.toLowerCase().includes(q) ? '' : 'none';
+      });
+    }
+
+    // Download Portrait
+    function downloadPhoto() {
+      const img = document.getElementById('dr-katebe-portrait');
+      const a = document.createElement('a');
+      a.href = img.src;
+      a.download = 'portrait.jpg';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      showToast('Downloading portrait.jpg...');
+    }
+
+    // Compose Inquiry Email
+    function handleInquirySubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      const email = document.getElementById('sender-email').value.trim();
+      const msg = document.getElementById('inquiry-message').value.trim();
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`${msg}\n\nFrom: ${name} (${email})`);
+      showToast('Opening your email client...');
+      window.location.href = `mailto:katebebornwell@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    // Scroll Reveal Observer
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.06 }
+    );
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
